@@ -1,0 +1,19 @@
+# 服务器配置
+PORT=3000
+
+# MySQL 数据库配置
+DB_HOST=localhost
+DB_PORT=3306
+DB_USER=root
+DB_PASSWORD=your_password_here
+DB_NAME=yxmys_order
+
+# 订单处理配置
+ACCESS_TOKEN=TbAldsbwsh7dngs975v93nf35g7tyht3ku9ysdw3ysnf73h7ezr
+APP_SECRET=xd8upfycnwb8uxk7tmypx3aam9yefppr
+AUTO_SHIP_URL=http://gw.api.agiso.com/alds/Trade/AldsProcessTrades
+
+# 配置说明：
+# ACCESS_TOKEN: 商家授权后获得的访问令牌
+# APP_SECRET: 开发者申请AppId时获得的应用密钥，用于API签名
+# AUTO_SHIP_URL: Agiso自动发货接口地址 
